@@ -105,7 +105,7 @@ public class Jugador implements Runnable {
 
                 if (cobrado) {
                     saldo += ganancia;
-                    System.out.println("Jugador " + id + " GANA " + ganancia + "€. Nuevo saldo: " + saldo + "€");
+                    System.out.println("Jugador " + id + " gana " + ganancia + "€. Nuevo saldo: " + saldo + "€");
                 } else {
                     System.out.println("La banca no puede pagar a Jugador " + id);
                 }

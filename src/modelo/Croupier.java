@@ -45,7 +45,7 @@ public class Croupier implements Runnable{
                     int numeroAleatorio = rand.nextInt(37);
                     this.ultimoNumero = numeroAleatorio;
                     System.out.println("\n=== NUEVA TIRADA ===");
-                    System.out.println("🎲 Número ganador: " + numeroAleatorio);
+                    System.out.println("Número ganador: " + numeroAleatorio);
                     System.out.println("Banca: " + banca.getSaldo() + "€");
 
                     this.notifyAll();
