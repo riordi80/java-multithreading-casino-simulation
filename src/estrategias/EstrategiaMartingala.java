@@ -7,7 +7,6 @@ import java.util.Random;
 /**
  * Estrategia Martingala: apuesta a un número fijo, duplicando la apuesta tras cada pérdida.
  * Si gana, vuelve a la apuesta base. Si pierde, duplica el importe.
- * Es una estrategia arriesgada que puede llevar a grandes pérdidas.
  * Premio: 36 veces lo apostado.
  */
 public class EstrategiaMartingala implements EstrategiaApuesta {
